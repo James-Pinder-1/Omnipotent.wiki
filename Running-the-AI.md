@@ -1,4 +1,3 @@
-# Running the AI
 Omnipotent is currently a windows-only program, as it uses a couple of single-platform libraries. Before running the script, please make sure your computer meets these requirements:
 * Windows 8.1 or later
 * At least 2GB of RAM (4-8 GB recommended)
