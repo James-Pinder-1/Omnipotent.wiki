@@ -1,5 +1,3 @@
-# Adding your own commands
-
 Since version 1.0.0 of Omnipotent, user have the ability to add their own python commands via the commands.py file
 
 ## How to add Commands
