@@ -12,7 +12,7 @@ def openbrowser():
 
 3. Add your function to the command list like so
 ```python
-commands.append(command(['prompt 1','prompt 2'],function,'completed message'))
-commands.append(command(['open browser','browser'],openbrowser,'opening...'))  
+commands.append(command(['prompt 1','prompt 2'],function,['completed message','completed message 2']))
+commands.append(command(['open browser','browser'],openbrowser,['opening...','opening web browser...']))  
 ```
 4. Save the file!
